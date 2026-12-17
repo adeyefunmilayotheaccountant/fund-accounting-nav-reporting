@@ -263,3 +263,19 @@ The exercise reinforced the importance of accuracy, consistency, reconciliation 
 ---
 
 **Disclaimer:** This project is for educational and portfolio demonstration purposes only. It is not investment advice, a live fund accounting system or an audited financial report.
+## Project Screenshots
+
+### 1. Investor Report
+![Investor Report](screenshots/01-investor-report.png)
+
+### 2. Daily NAV
+![Daily NAV](screenshots/02-daily-nav.png)
+
+### 3. Controls Dashboard
+![Controls Dashboard](screenshots/03-controls.png)
+
+### 4. Holdings
+![Holdings](screenshots/04-holdings.png)
+
+### 5. Reconciliation
+![Reconciliation](screenshots/05-reconciliation.png)
