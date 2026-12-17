@@ -263,19 +263,34 @@ The exercise reinforced the importance of accuracy, consistency, reconciliation 
 ---
 
 **Disclaimer:** This project is for educational and portfolio demonstration purposes only. It is not investment advice, a live fund accounting system or an audited financial report.
+---
+
 ## Project Screenshots
 
+The following screenshots provide an overview of the workbook's key components, reporting outputs and validation processes.
+
 ### 1. Investor Report
-![Investor Report](screenshots/01-investor-report.png)
+The investor report presents the fund's NAV, investor activity, performance summary and portfolio allocation.
+
+![Investor Report](screenshots/INVESTOR%20REPORT.png)
 
 ### 2. Daily NAV
-![Daily NAV](screenshots/02-daily-nav.png)
+The Daily NAV sheet tracks daily portfolio valuations, cash balances, accrued expenses, net asset value and NAV per share.
+
+![Daily NAV](screenshots/DAILY%20NAV.png)
 
 ### 3. Controls Dashboard
-![Controls Dashboard](screenshots/03-controls.png)
+The controls dashboard brings together the project's validation checks and accounting control results.
+
+![Controls Dashboard](screenshots/CONTROLS.png)
 
 ### 4. Holdings
-![Holdings](screenshots/04-holdings.png)
+The holdings sheet tracks portfolio positions, quantities, acquisition costs, market values and unrealised gains or losses.
+
+![Holdings](screenshots/HOLDINGS.png)
 
 ### 5. Reconciliation
-![Reconciliation](screenshots/05-reconciliation.png)
+The reconciliation schedule compares key accounting balances and highlights differences requiring investigation.
+
+![Reconciliation](screenshots/RECONCILIATION.png)
+
